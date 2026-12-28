@@ -180,7 +180,7 @@
 
                     <ul class="list-unstyled">
                         <li><a href="{{ route('blog.index') }}">Blog</a></li>
-                        <li><a href="{{ route('contact') }}">Contact Us</a></li>
+{{--                        <li><a href="{{ route('contact') }}">Contact Us</a></li>--}}
                         <li>
                             <a href="https://www.youtube.com/@walterprorok213"
                                target="_blank"

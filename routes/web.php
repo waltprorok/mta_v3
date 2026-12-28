@@ -23,8 +23,8 @@ Route::middleware(ProtectAgainstSpam::class)->group(function () {
 // Routes for marketing
 Route::get('/', 'HomeController@index')->name('home');
 Route::get('pricing', 'HomeController@pricing')->name('pricing');
-Route::get('contact', 'HomeController@contact')->name('contact');
-Route::post('contact', 'HomeController@createContact')->middleware(ProtectAgainstSpam::class);
+//Route::get('contact', 'HomeController@contact')->name('contact');
+//Route::post('contact', 'HomeController@createContact')->middleware(ProtectAgainstSpam::class);
 Route::get('privacy', 'HomeController@privacy')->name('privacy');
 Route::get('faq', 'HomeController@faq')->name('faq');
 Route::get('terms', 'HomeController@terms')->name('terms');
