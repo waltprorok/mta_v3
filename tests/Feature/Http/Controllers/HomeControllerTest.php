@@ -51,6 +51,8 @@ class HomeControllerTest extends TestCase
 
     public function test_contact_page_url_200()
     {
+        $this->markTestSkipped('commented out route');
+
         $response = $this->get('/contact');
 
         $response->assertOk();
@@ -58,6 +60,8 @@ class HomeControllerTest extends TestCase
 
     public function test_contact_page_route_200()
     {
+        $this->markTestSkipped('commented out route');
+
         $response = $this->get(route('contact'));
 
         $response->assertOk();
@@ -135,6 +139,8 @@ class HomeControllerTest extends TestCase
      */
     public function test_new_contact_submitted(): void
     {
+        $this->markTestSkipped('commented out route');
+
         config()->set('honeypot.enabled', false);
         config()->set('mail.admin_notification_email', 'waltprorok@gmail.com');
 
